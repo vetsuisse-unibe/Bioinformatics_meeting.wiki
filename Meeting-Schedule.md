@@ -1,4 +1,4 @@
-Welcome to Vetsuisse Bioinformatics Meeting
+Welcome to Vetsuisse Book Club
 
 ##Details
 
@@ -6,7 +6,7 @@ Welcome to Vetsuisse Bioinformatics Meeting
 
 |Meeting|On|By|
 |-------|--|--|
-|Chapter 1|2019-01-05|all|
+|Introduction|2019-08-20|Dominic|
 ||||
 
 ![MSMB](http://web.stanford.edu/class/bios221/book/images/MSFMB-Cover2-compressed.jpg)
